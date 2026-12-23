@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Pradip Sahoo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 87, "left": -0.6, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -32.4, "left": 32.6, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 3.95,
+      "left": 86.4,
+      "attrs": { "value": "1000" }
+    },
+    { "type": "wokwi-led", "id": "led2", "top": -32.4, "left": -5.8, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 23.15,
+      "left": 76.8,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "r1:2", "uno:10", "green", [ "v0" ] ],
+    [ "r1:1", "led1:A", "green", [ "v0" ] ],
+    [ "led1:C", "uno:GND.1", "green", [ "v0" ] ],
+    [ "r2:1", "led2:A", "blue", [ "v0", "h-57.6" ] ],
+    [ "led2:C", "uno:GND.1", "blue", [ "v86.4", "h-9.2" ] ],
+    [ "r2:2", "uno:9", "blue", [ "v0", "h18" ] ]
+  ],
+  "dependencies": {}
+}
