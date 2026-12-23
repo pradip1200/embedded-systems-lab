@@ -30,7 +30,7 @@ My focus is on understanding microcontroller architecture, developing firmware i
 | 07 | Interrupt-Based Button Handling | ISRs and event flags |
 | 08 | Timer1 in CTC Mode | Prescalers and compare matching |
 | 09 | Hardware Output Compare | Hardware-controlled pin toggling |
-| 10 | Phase-Shifted LED Blinking | Timer-driven signal generation |
+| 10 | [Phase-Shifted LED Blinking](./04-timers/phase-shifted-led-blinking/) | Timer1 CTC, Hardware Output Compare |
 
 Source code, circuit diagrams, and demonstration videos are being added progressively.
 
